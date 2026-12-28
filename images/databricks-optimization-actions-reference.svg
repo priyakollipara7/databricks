@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111e"/><stop offset="1" stop-color="#101d30"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#17263a"/><stop offset="1" stop-color="#101b2a"/></linearGradient>
+ <style>
+ .t{font-family:Inter,Arial,sans-serif;fill:#e8eef7}.muted{fill:#9aaac0;font-family:Inter,Arial,sans-serif}.h{font-family:Inter,Arial,sans-serif;fill:#f4f7fb;font-weight:700}.small{font:13px Inter,Arial,sans-serif;fill:#aab9cb}.tiny{font:11px Inter,Arial,sans-serif;fill:#9aabc0}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<rect x="0" y="0" width="1440" height="68" fill="#0b1625"/>
+<path d="M0 68H1440" stroke="#263a52"/>
+<g transform="translate(28 17)"><path d="M0 12L20 0l20 12-20 12zM0 23l20 12 20-12M0 34l20 12 20-12" fill="none" stroke="#38bdf8" stroke-width="3"/></g>
+<text x="84" y="42" class="h" font-size="24">Databricks Optimization Insights</text>
+<text x="1165" y="39" class="small">Analysis period: Last 30 days</text>
+<rect x="24" y="86" width="1392" height="54" rx="12" fill="#101e30" stroke="#293d55"/>
+<g class="t" font-size="16" font-weight="600"><text x="55" y="120">Summary</text><text x="205" y="120" fill="#7db9ff">⚡ Actions</text><text x="365" y="120">Job Drill-down</text><text x="555" y="120">Table Health</text></g>
+<rect x="185" y="135" width="100" height="3" rx="2" fill="#63a7ff"/>
+<text x="35" y="180" class="h" font-size="24">Optimization Actions</text>
+<text x="35" y="204" class="muted" font-size="13">Prioritized recommendations to reduce cost, improve performance and increase reliability.</text>
+<g>
+ <rect x="30" y="225" width="438" height="194" rx="14" fill="url(#panel)" stroke="#28b88c" stroke-width="1.5"/>
+ <rect x="501" y="225" width="438" height="194" rx="14" fill="url(#panel)" stroke="#e7a23b" stroke-width="1.5"/>
+ <rect x="972" y="225" width="438" height="194" rx="14" fill="url(#panel)" stroke="#9077ed" stroke-width="1.5"/>
+ <g class="h" font-size="20"><text x="55" y="265">▣ Infrastructure</text><text x="526" y="265">⌘ Code &amp; Queries</text><text x="997" y="265">▤ Data &amp; Storage</text></g>
+ <g class="small"><text x="55" y="290">12 findings identified</text><text x="526" y="290">24 findings identified</text><text x="997" y="290">11 findings identified</text></g>
+ <g class="tiny"><text x="55" y="324">PROGRESS</text><text x="435" y="324" text-anchor="end">—</text><text x="526" y="324">PROGRESS</text><text x="906" y="324" text-anchor="end">—</text><text x="997" y="324">PROGRESS</text><text x="1377" y="324" text-anchor="end">—</text></g>
+ <rect x="55" y="338" width="385" height="8" rx="4" fill="#29394c"/><rect x="526" y="338" width="385" height="8" rx="4" fill="#29394c"/><rect x="997" y="338" width="385" height="8" rx="4" fill="#29394c"/>
+ <g class="tiny"><text x="55" y="382">HIGH / MEDIUM / LOW</text><text x="55" y="400">Potential savings: only when supported</text><text x="526" y="382">HIGH / MEDIUM / LOW</text><text x="526" y="400">Potential savings: only when supported</text><text x="997" y="382">HIGH / MEDIUM / LOW</text><text x="997" y="400">Potential savings: only when supported</text></g>
+</g>
+<rect x="30" y="442" width="1380" height="410" rx="14" fill="url(#panel)" stroke="#293d55"/>
+<text x="55" y="480" class="h" font-size="19">All Findings</text>
+<g>
+ <rect x="55" y="500" width="132" height="34" rx="8" fill="#1d3551" stroke="#4c7aa6"/><text x="72" y="522" class="small">All insights ▾</text>
+ <rect x="198" y="500" width="142" height="34" rx="8" fill="#142338" stroke="#344a63"/><text x="215" y="522" class="small">All categories ▾</text>
+ <rect x="351" y="500" width="135" height="34" rx="8" fill="#142338" stroke="#344a63"/><text x="368" y="522" class="small">All priorities ▾</text>
+ <rect x="1020" y="500" width="260" height="34" rx="8" fill="#0c1827" stroke="#344a63"/><text x="1040" y="522" class="small">⌕  Search jobs, tables, insights...</text>
+ <text x="1310" y="522" class="small">Reset filters</text>
+</g>
+<rect x="50" y="552" width="1340" height="43" rx="6" fill="#20334a"/>
+<g class="tiny" font-weight="700"><text x="68" y="578">PRIORITY</text><text x="190" y="578">CATEGORY</text><text x="395" y="578">ENTITY / JOB</text><text x="655" y="578">INSIGHT / ISSUE</text><text x="1000" y="578">POTENTIAL SAVINGS</text><text x="1170" y="578">EFFORT</text><text x="1280" y="578">DETAIL</text></g>
+<g stroke="#2a3c52">
+ <path d="M50 650H1390M50 705H1390M50 760H1390M50 815H1390"/>
+</g>
+<g class="t" font-size="14">
+ <text x="68" y="630" fill="#ff7777">● Critical</text><text x="190" y="630">⌘ Code &amp; Queries</text><text x="395" y="630">customer_pipeline</text><text x="655" y="630">Review expensive join condition</text><text x="1000" y="630">—</text><text x="1170" y="630">Medium</text><text x="1280" fill="#8dbdff">View details →</text>
+ <text x="68" y="685" fill="#ffb75c">● High</text><text x="190" y="685">▣ Infrastructure</text><text x="395" y="685">daily_sales_job</text><text x="655" y="685">Review cluster sizing</text><text x="1000" y="685">—</text><text x="1170" y="685">Low</text><text x="1280" fill="#8dbdff">View details →</text>
+ <text x="68" y="740" fill="#ffb75c">● High</text><text x="190" y="740">▤ Data &amp; Storage</text><text x="395" y="740">customer_events</text><text x="655" y="740">Investigate small-file count</text><text x="1000" y="740">—</text><text x="1170" y="740">Medium</text><text x="1280" fill="#8dbdff">View details →</text>
+ <text x="68" y="795" fill="#e9c46a">● Medium</text><text x="190" y="795">⌘ Code &amp; Queries</text><text x="395" y="795">aggregation_notebook</text><text x="655" y="795">Investigate shuffle and skew</text><text x="1000" y="795">—</text><text x="1170" y="795">Medium</text><text x="1280" fill="#8dbdff">View details →</text>
+</g>
+<text x="35" y="882" class="tiny">Design reference only — illustrative layout and labels; populate with validated workspace data. Read-only POC, four pages.</text>
+</svg>
